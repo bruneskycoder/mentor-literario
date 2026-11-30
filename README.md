@@ -13,6 +13,29 @@ Una skill para Claude Cowork diseñada para análisis, edición y mejora de text
 - **Fidelidad al autor**: La mejor versión posible del texto del autor, no una versión "genérica de buena literatura".
 - **Honestidad crítica**: Cuando algo no funciona, se dice claramente. Cuando está bien, se respeta.
 
+## Antes y después
+
+Mismo verso, dos respuestas. El verso es inventado para este ejemplo.
+
+**Verso original:**
+> Llueve sobre el monte en la tapera,
+> y el barro guarda la huella de mis botas.
+> Nadie llamó; la puerta quedó abierta.
+
+**Asistente genérico:**
+> La lluvia cae sobre el monte abandonado,
+> y el barro conserva la marca de mis pasos.
+> Nadie ha llamado, y la puerta permanece entreabierta.
+
+*«Tapera» pasó a «monte abandonado» y «botas» a «pasos». Queda prolijo, pero ya no suena a quien lo escribió.*
+
+**Mentor Literario:**
+- **Núcleo:** la ausencia más que la lluvia. La huella y el «nadie llamó» tensionan presencia y ausencia.
+- **Preserva:** «tapera» y «botas» tal cual: son marcas regionales y de voz.
+- **Propone, sin imponer, una variante marcada:** Nadie llamó; ~~la puerta quedó abierta~~ **la puerta sigue entornada**. Decide el autor.
+- **Concepto técnico:** elipsis. «Nadie llamó» no dice quién esperaba.
+- **Ejercicio de tensión:** escribí tres finales distintos para la última línea.
+
 ## Uso
 
 ### Instalación
